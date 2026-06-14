@@ -2,30 +2,34 @@
 
 Nowoczesna strona-wizytowka warsztatu samochodowego, projektowana dla marki technicznej premium. Projekt stawia na zaufanie, konkretna komunikacje, szybki kontakt telefoniczny i wyrazna specjalizacje w obsludze samochodow marki Mercedes.
 
+## Live
+
+Projekt jest dostępny pod adresem: https://autodoctor.armast.pl
+
 ## Podglad
 
 ### Dark mode
 
 Wysoki kontrast, techniczny charakter i spokojna, precyzyjna prezentacja uslug. Ciemny wariant podkresla premium ton marki, dobrze eksponuje fotografie auta i nadaje stronie bardziej warsztatowy, specjalistyczny charakter. Uklad zostal zaprojektowany tak, zeby najwazniejsze informacje, CTA i dane kontaktowe pozostawaly czytelne nawet przy mocnym, ciemnym tle.
 
-| Homepage                                                         | About                                                          |
-| ---------------------------------------------------------------- | -------------------------------------------------------------- |
+| Homepage                                                            | About                                                             |
+| ------------------------------------------------------------------- | ----------------------------------------------------------------- |
 | ![AutoDoctor homepage in dark mode](docs/images/dark-homepage.jpeg) | ![AutoDoctor about page in dark mode](docs/images/dark-about.png) |
 
-| Services                                                             | Contact                                                            |
-| -------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Services                                                                | Contact                                                               |
+| ----------------------------------------------------------------------- | --------------------------------------------------------------------- |
 | ![AutoDoctor services page in dark mode](docs/images/dark-services.png) | ![AutoDoctor contact page in dark mode](docs/images/dark-contact.png) |
 
 ### Light mode
 
 Light theme pozostaje dostepny jako jasny wariant interfejsu, zachowujac te sama strukture informacji i czytelnosc podstron.
 
-| Homepage                                                           | About                                                            |
-| ------------------------------------------------------------------ | ---------------------------------------------------------------- |
+| Homepage                                                              | About                                                               |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | ![AutoDoctor homepage in light mode](docs/images/light-homepage.jpeg) | ![AutoDoctor about page in light mode](docs/images/light-about.png) |
 
-| Services                                                               | Contact                                                              |
-| ---------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| Services                                                                  | Contact                                                                 |
+| ------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
 | ![AutoDoctor services page in light mode](docs/images/light-services.png) | ![AutoDoctor contact page in light mode](docs/images/light-contact.png) |
 
 ### Strony systemowe
